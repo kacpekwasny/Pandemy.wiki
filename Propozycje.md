@@ -1,0 +1,1 @@
+Szczegolowe wyjasnienie dzialania kazdej klasy, uzytych algorytmow, zasady dzialania itp.
