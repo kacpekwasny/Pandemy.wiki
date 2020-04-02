@@ -8,6 +8,12 @@
 <h3>Bus:</h3><br>
    Autobus, trasa skladajaca sie z [Road, Road, Road] oczywiscie musza sie stykac koncami te drogi<br>
 <br>
-<h3>anonim:</h3><br>
-   w jakiejś class musi znajdować się funkcja (moze self.navigate(dest=(x, y))) Bierze: x, y celu, a zwraca listę dróg, po<br> których idąc po kolei będzie się   <br>
+<br>
+<br>
+Nie wiem gdzie ale gdzieś muszą pojść te funkcje: <br>
+<h3>None:</h3><br>
+   Bierze: x, y celu, a zwraca listę dróg, po<br>
+   których idąc po kolei będzie się<br>
    dochodziło do celu<br>
+<br>
+   robi samochod, wszyscy w samochodzie sa zarazani, maja wspolny status.infected<br>
