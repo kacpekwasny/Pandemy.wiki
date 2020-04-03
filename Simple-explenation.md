@@ -12,5 +12,22 @@ Różni ludzie należą do tego samego domu/mieszkania ale dałbym opcje, która
 Każda osoba ma generowany plan dnia, czyli obiekty gdzie ma być i ramy czasowe kiedy ma tam być:<br>
 Tutaj godzina jest podzielona na 1000 czesci<br>
 
-    self.day_plan = [ [ self.home, (0, 7500)],  [ self.work, (8000, 16000)],
-                [ shop_ls[3], (16500, 17000)],  [ self.home, (18000, 24000)] ]
+    self.day_plan = [[ self.home, (0, 7500)],  [ self.work, (8000, 16000)],
+               [ shop_ls[3], (16500, 17000)],  [ self.home, (18000, 24000)]]
+
+<br>
+Symulacja będzie podzielona na tury, podczas każdej z nich:<br>
+-sprawdza czy miejsce osoby pokrywa się z jej day_plan'em.<br>
+ -jeżeli nie to liczy czas jaki zajmie jej dojście / dojechanie / autobus= t<br>
+  Jeżeli jedzie to ustawia swój status na 'w trasie' tym samym wyłączając się<br>
+  z symulacji jako że w samochodzie nikogo nie zarazi ani sama się nie zarazi<br>
+  Jeżeli idzie, albo jedzie autobusem, to nie jest wyłączona z symulacji jako,<br>
+  może się zarazić albo zarazić kogoś innego.<br>
+-Kiedy upora się ze wszystkimi ludźmi to przechodzi do listy obiektów i dla każdego<br>
+  przeprowadza trwającą %czas% symulacje zdefiniowaną dla każdego obiektu.<br>
+  # self.symulation(%czas%) ? taki standard?<br>
+<br>
+<br>
+<h3>obiekt.simulation(czas)</h3><br>
+<br>
+Każdy obiekt ma przypisane osoby, osoby które są w środku, np.: sklep ma pracowników i klientów<br>
