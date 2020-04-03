@@ -11,5 +11,6 @@ Różni ludzie należą do tego samego domu/mieszkania ale dałbym opcje, która
 <br>
 Każda osoba ma generowany plan dnia, czyli obiekty gdzie ma być i ramy czasowe kiedy ma tam być:<br>
 Tutaj godzina jest podzielona na 1000 czesci<br>
-```python
-plan = [ [self.home, (0, 7500)], [self.work, (8000, 16000)], [shop_ls[3], (16500, 17000)], [self.home, (18000, 24000)] ]```
+
+    plan = [ [self.home, (0, 7500)], [self.work, (8000, 16000)], [shop_ls[3], (16500, 17000)], [self.home, (18000, 24000)] 
+    ]
