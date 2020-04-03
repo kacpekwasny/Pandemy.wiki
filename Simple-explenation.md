@@ -17,12 +17,13 @@ Tutaj godzina jest podzielona na 1000 czesci<br>
 
 <br>
 Symulacja będzie podzielona na tury, podczas każdej z nich:<br>
--sprawdza czy miejsce osoby pokrywa się z jej day_plan'em.<br>
- -jeżeli nie to liczy czas jaki zajmie jej dojście / dojechanie / autobus= t<br>
-  Jeżeli jedzie to ustawia swój status na 'w trasie' tym samym wyłączając się<br>
-  z symulacji jako że w samochodzie nikogo nie zarazi ani sama się nie zarazi<br>
-  Jeżeli idzie, albo jedzie autobusem, to nie jest wyłączona z symulacji jako,<br>
-  może się zarazić albo zarazić kogoś innego.<br>
+* sprawdza czy miejsce osoby pokrywa się z jej day_plan'em.<br>
+⋅⋅⋅* jeżeli nie to liczy czas jaki zajmie jej dojście / dojechanie / autobus= t<br>
+⋅⋅⋅⋅⋅⋅Jeżeli jedzie to ustawia swój status na 'w trasie' tym samym wyłączając się<br>
+⋅⋅⋅⋅⋅⋅z symulacji jako że w samochodzie nikogo nie zarazi ani sama się nie zarazi<br>
+⋅⋅⋅⋅⋅⋅Jeżeli idzie, albo jedzie autobusem, to nie jest wyłączona z symulacji jako,<br>
+⋅⋅⋅⋅⋅⋅może się zarazić albo zarazić kogoś innego.<br>
+<br>
 -Kiedy upora się ze wszystkimi ludźmi to przechodzi do listy obiektów i dla każdego<br>
   przeprowadza trwającą %czas% symulacje zdefiniowaną dla każdego obiektu.<br>
   # self.symulation(%czas%) ? taki standard?<br>
@@ -31,3 +32,5 @@ Symulacja będzie podzielona na tury, podczas każdej z nich:<br>
 <h3>obiekt.simulation(czas)</h3><br>
 <br>
 Każdy obiekt ma przypisane osoby, osoby które są w środku, np.: sklep ma pracowników i klientów<br>
+Symulacja ma kierować tymi, którzy są w sklepie albo "obok", tzn.: jeżeli ktoś jest w sklepie<br>
+to ten sklep powinien mieć opcje aby jak najlepiej modelować i kierować ludźmi.
