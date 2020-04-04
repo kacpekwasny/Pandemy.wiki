@@ -12,8 +12,9 @@ Bus, Shop, Galery, Park, Playgroud </h6>
 W większości wszystko będzie się składało do tego jak chodzi Person czyli jego funkcji ``Person.move()`` oraz kiedy będzie się zarażał, np.: jadąc samochodem nikt nie zarazi się od motocyklisty metr obok, ale w autobusie z chorym jadącym z tą samą prędkością już tak.<br>
 
 Głównie te wszystkie class'y mają modelować życie w mieście / miastach / na peryferiach, a Person w zależności od tego na 
-
 terenie należącym do jakiego _obiektu_ będzie kierowany przez ten _obiekt_ w jego `self.simulation()`.<br>
+Jeżeli będziemyy chcieli symulować np.: listonosza, który nie bedzie siedzial w day_place, tylko jeździł i miał krótkie kontakty z ludźmi będzie kierowany przez coś innego na co nie mam pomysłu teraz to pisząc.
+
 Różni ludzie należą do tego samego domu / mieszkania ale dałbym opcje, która by wyłączała symulowanie poruszania się w domu 
 osób, gdyż bardzo szybko wszyscy się zarażą, więc obiekt Home byłby podatny na status `Person.infected` jakiejkolwiek z osób, kiedy jedna osoba jest chora wszyscy należący do domu przyjmują taki sam status kiedy wejdą do zakażonego domu.
 <br>
