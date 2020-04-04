@@ -1,3 +1,1 @@
-##### Procent zarazenia obiektu bedzie sie liczylo przez to jak dlugo osoba zarazona chodzi po budynku i roznosi zarazki
-
-Procent zarazenia bedzie wplywal na szanse na zarazanie sie innych osob w tym budynku, bez kontaku, przez samo przebywanie w nim.
+# Jest taka zakładka Issues na górze druga od lewej, ona jest od tego tak odkryłem, więc przenosimy to!
