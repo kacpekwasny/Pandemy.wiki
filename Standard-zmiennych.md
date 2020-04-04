@@ -38,3 +38,9 @@ Użyj: ``delattr(self, " %class_name%_%twoja_nazwa_zmiennej% ")``
     Traceback (most recent call last):
       File "<stdin>", line 1, in <module>
     AttributeError: 'Person' object has no attribute 'Day_Place_czas_na_przerwie'
+
+### Atrybuty
+    ### koordynaty dla wszystkiego ###
+    self.cords = (x, y)   # Sam środek
+    ### jak coś zajmuje powierzchnię ###
+    self.area = ((x1, x2), (y1, y2))
