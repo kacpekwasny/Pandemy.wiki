@@ -16,6 +16,4 @@ Koniecznie potrzebujesz dodać do osoby jakis atrybut, Teraz moze sie zrobic kie
 Staraj sie usuwać w miarę atrybuty, które już ci się nie przydadzą.<br>
 Użyj:<br>
 <br>
-```python
-delattr(self, %class_name%_%twoja_nazwa_zmiennej%)
-```
+    delattr(self, %class_name%_%twoja_nazwa_zmiennej%)
