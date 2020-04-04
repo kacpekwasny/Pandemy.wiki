@@ -11,4 +11,11 @@ chg_dire = move_dict["chance_change_direction"]<br>
 <h3>Dodawanie atrybutów do innych class </h3><br>
 Zalozmy, ze pracujesz nad _funkcja symulacji swojej class'y_ i potrzebujesz jakos zapamietac dla kazdej osoby jaki czas gdzies spedzila, aby kontrolowac czas po ktorym opóści to miejsce.<br>
 Koniecznie potrzebujesz dodać do osoby jakis atrybut, Teraz moze sie zrobic kiepsko jezeli ktos w innej klasie doda atrybut o takiej samej nazwie.<br>
-<h4>STANDARD: <h5>self.%class_name%_%twoja_nazwa%</h5></h4>
+<h4>STANDARD:</h4>
+<h5>self.%class_name%_%twoja_nazwa_zmiennej%</h5>
+Staraj sie usuwać w miarę atrybuty, które już ci się nie przydadzą.<br>
+Użyj:<br>
+<br>
+```python
+delattr(self, %class_name%_%twoja_nazwa_zmiennej%)
+```
