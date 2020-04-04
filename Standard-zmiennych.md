@@ -42,5 +42,6 @@ Użyj: ``delattr(self, " %class_name%_%twoja_nazwa_zmiennej% ")``
 ### Atrybuty
     ### koordynaty dla wszystkiego ###
     self.cords = (x, y)   # Sam środek
+
     ### jak coś zajmuje powierzchnię ###
     self.area = ((x1, x2), (y1, y2))
