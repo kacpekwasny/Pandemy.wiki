@@ -8,8 +8,7 @@ Przykład:<br>
 Wypadałoby pewnie w samym kodzie dla wygody nadawać zmiennym krotsze nazwy<br>
 chg_dire = move_dict["chance_change_direction"]<br>
 <br>
-<h3>Dodawania atrybotow do innych class</h3><br>
+<h3>Dodawanie atrybutów do innych class </h3><br>
 Zalozmy, ze pracujesz nad _funkcja symulacji swojej class'y_ i potrzebujesz jakos zapamietac dla kazdej osoby jaki czas gdzies spedzila, aby kontrolowac czas po ktorym opóści to miejsce.<br>
 Koniecznie potrzebujesz dodać do osoby jakis atrybut, Teraz moze sie zrobic kiepsko jezeli ktos w innej klasie doda atrybut o takiej samej nazwie.<br>
-<h4>STANDARD:</h5>
-<h5>self.%class_name%_%twoja_nazwa%</h5>
+<h4>STANDARD: <h5>self.%class_name%_%twoja_nazwa%</h5></h4>
