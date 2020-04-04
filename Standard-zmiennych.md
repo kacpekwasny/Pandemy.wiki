@@ -13,8 +13,9 @@ Wypadałoby pewnie w samym kodzie dla wygody nadawać zmiennym krotsze nazwy<br>
 
 ### Dodawanie atrybutów do innych class<br>
 
-Zalozmy, ze pracujesz nad _funkcja symulacji swojej class'y_ i potrzebujesz jakos zapamietac dla kazdej osoby jaki czas gdzies spedzila, aby kontrolowac czas po ktorym opóści to miejsce.<br>
-Koniecznie potrzebujesz dodać do osoby jakis atrybut, Teraz moze sie zrobic kiepsko jezeli ktos w innej klasie doda atrybut o takiej samej nazwie.<br>
+Załóżmy, ze pracujesz nad _**funkcja symulacji swojej class'y**_ i potrzebujesz jakoś zapamiętać dla każdej osoby jaki czas gdzieś spędziła, aby kontrolować czas po którym opuści to miejsce.<br>
+Koniecznie potrzebujesz dodać do osoby jakiś atrybut!<br>
+Teraz może się zrobić kiepsko jeżeli ktoś w innej klasie doda atrybut o takiej samej nazwie. **DLATEGO:** <br>
 <h4>STANDARD:</h4>
 
 ``class_object.'your_class_name'_'twoja_nazwa_zmiennej'`` <br>
@@ -33,3 +34,7 @@ Użyj: ``delattr(self, " %class_name%_%twoja_nazwa_zmiennej% ")``
 <br>
 
     >>> delattr(kacper, "Day_Place_czas_na_przerwie")
+    >>> kacper.Day_Place_czas_na_przerwie
+    Traceback (most recent call last):
+      File "<stdin>", line 1, in <module>
+    AttributeError: 'Person' object has no attribute 'Day_Place_czas_na_przerwie'
