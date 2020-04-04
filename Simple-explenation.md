@@ -21,7 +21,7 @@ osób, gdyż bardzo szybko wszyscy się zarażą, więc obiekt Home byłby podat
 ### Działanie
 #### Dzień w symulacji godziny (0-24)
 Każda osoba ma generowany plan dnia, czyli obiekty gdzie ma być i ramy czasowe kiedy ma tam być:<br>
-Tutaj godzina jest podzielona na 1000 czesci<br>
+Tutaj godzina jest podzielona na 1000 części<br>
 
     self.day_plan = [[ self.home, (0, 7500)],  [ self.work, (8000, 16000)],
                [ shop_ls[3], (16500, 17000)],  [ self.home, (18000, 24000)]]
@@ -31,11 +31,11 @@ Symulacja będzie podzielona na tury, podczas każdej z nich:<br>
 
 * sprawdza czy miejsce osoby pokrywa się z jej day_plan'em.<br>
   * Jeżeli nie to liczy czas jaki zajmie jej ``dojście / dojechanie / autobusem = t``<br>
-    * Jeżeli jedzie transportem w ktorym nie moze sie zarazic albo zarazic innych to ustawia swój status na 'w trasie' tym 
+    * Jeżeli jedzie transportem w którym nie może się zarazić albo zarazić innych to ustawia swój status na 'w trasie' tym 
       samym wyłączając się z symulacji na czas `` t `` i teleportując do celu gdzie włączy się do symulacji po minięciu czasu ``t``.    
     * Jeżeli idzie, albo jedzie autobusem, to nie jest wyłączona z symulacji jako, że może się zarazić albo zarazić kogoś innego.<br>
       W autobusie będzie symulowana przez ``Autobus.simulation()``
-  * Jeżeli jest tam gdzie być powinna to bedzie symulowana przez symulacje obiketu w ktorym sie znajduje
+  * Jeżeli jest tam gdzie być powinna to będzie symulowana przez symulacje obiektu w którym się znajduje
 
 <br>
 -Kiedy upora się ze wszystkimi ludźmi to przechodzi do listy obiektów i dla każdego<br>
